@@ -7,7 +7,7 @@
   stroke: (x: none, y: 0.45pt + rgb("#cbd5e1")),
   fill: (x, y) => if y == 0 { rgb("#e9eff7") },
   table.header(..headers.map(h => strong(h))),
-  ..cells.pos(),
+  ..cells.pos().flatten().map(cell => [#cell]),
 )
 #let flow(label) = box(
   width: 100%, inset: 6pt, fill: rgb("#eef3fa"), stroke: 0.45pt + rgb("#bac9dc"),
