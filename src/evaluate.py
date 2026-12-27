@@ -36,7 +36,7 @@ def write_evaluation(all_rows, output):
             "macro_f1": score(true, predicted),
         })
         p, r, f, n = precision_recall_fscore_support(
-            true, predicted, labels=CLASSES, zero_division=0,
+            true, predicted, labels=CLASSES, average=None, zero_division=0,
         )
         by_class.extend(
             {"model": model, "class": label, "precision": pp, "recall": rr,
