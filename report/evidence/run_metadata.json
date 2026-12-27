@@ -1,0 +1,55 @@
+{
+  "source_rows": 19239,
+  "source_columns": 110,
+  "missing_ids": 0,
+  "raw_duplicate_rows": 0,
+  "duplicate_id_rows": 0,
+  "position_status_counts": {
+    "valid": 17107,
+    "goalkeeper": 2132
+  },
+  "dataset_sha256": "b82a9a932ef74729d05e95b6f72334e664711bf6326132d8c38f5912cfc41c3f",
+  "class_order": [
+    "Hậu vệ",
+    "Tiền vệ",
+    "Tiền đạo"
+  ],
+  "seed": 42,
+  "features": [
+    "attacking_finishing",
+    "attacking_short_passing",
+    "skill_long_passing",
+    "skill_dribbling",
+    "skill_ball_control",
+    "movement_acceleration",
+    "movement_sprint_speed",
+    "power_stamina",
+    "power_strength",
+    "mentality_interceptions",
+    "defending_marking_awareness",
+    "defending_standing_tackle"
+  ],
+  "splits": {
+    "train": 11974,
+    "validation": 2566,
+    "test": 2567
+  },
+  "versions": {
+    "python": "3.14.4",
+    "numpy": "2.5.5",
+    "pandas": "3.1.2",
+    "scikit_learn": "1.10.0"
+  },
+  "system": "Darwin 25.6.0 (arm64)",
+  "selected": {
+    "tree": {
+      "validation_macro_f1": 0.8052227877594835,
+      "depth": 8
+    },
+    "knn": {
+      "validation_macro_f1": 0.8397462723529322,
+      "k": 15,
+      "metric": "euclidean"
+    }
+  }
+}

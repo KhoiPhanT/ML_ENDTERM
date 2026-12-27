@@ -1,0 +1,13 @@
+column,missing_original,not_numeric,outside_1_99,min_valid,max_valid,distinct_valid
+attacking_finishing,0,0,0,2,95,94
+attacking_short_passing,0,0,0,7,94,86
+skill_long_passing,0,0,0,9,93,85
+skill_dribbling,0,0,0,4,96,92
+skill_ball_control,0,0,0,8,96,88
+movement_acceleration,0,0,0,14,97,84
+movement_sprint_speed,0,0,0,15,97,83
+power_stamina,0,0,0,12,97,86
+power_strength,0,0,0,19,97,77
+mentality_interceptions,0,0,0,3,91,89
+defending_marking_awareness,0,0,0,4,93,89
+defending_standing_tackle,0,0,0,5,93,88
