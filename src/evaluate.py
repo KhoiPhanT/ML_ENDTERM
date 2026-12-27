@@ -27,6 +27,24 @@ def prediction_rows(frame, predicted, model):
     return rows
 
 
+def write_train_eda(train, output):
+    skills = {
+        "attacking_finishing": "Dứt điểm",
+        "attacking_short_passing": "Chuyền ngắn",
+        "defending_standing_tackle": "Tắc bóng đứng",
+    }
+    fig, axes = plt.subplots(1, len(skills), sharey=True, figsize=(8, 3.1),
+                             layout="constrained")
+    for ax, (column, title) in zip(axes, skills.items(), strict=True):
+        values = [train.loc[train["label"].eq(role), column].dropna() for role in CLASSES]
+        ax.boxplot(values, tick_labels=("HV", "TV", "TĐ"))
+        ax.set_title(title)
+        ax.grid(axis="y", alpha=0.25)
+    axes[0].set_ylabel("Điểm kỹ năng")
+    fig.savefig(output / "train_skills.png", dpi=160)
+    plt.close(fig)
+
+
 def write_evaluation(all_rows, output):
     overall, by_class, by_group, examples = [], [], [], []
     for model, rows in all_rows.groupby("model", sort=False):

@@ -43,6 +43,12 @@ Mã vị trí ngoài sân quan sát được được gộp theo bảng dưới.
   caption: [Chia phân tầng xấp xỉ 70/15/15 với seed 42. Mỗi ID xuất hiện đúng một tập.],
 )
 
+#figure(
+  image("evidence/train_skills.png", width: 94%),
+  caption: [Ba chỉ số đại diện trong tập train. HV: Hậu vệ; TV: Tiền vệ; TĐ: Tiền đạo.],
+)
+Trong tập train, trung vị điểm dứt điểm tăng từ 34 ở Hậu vệ lên 56 ở Tiền vệ và 66 ở Tiền đạo. Ở tắc bóng đứng, trung vị lần lượt là 66, 56 và 26. Chuyền ngắn có trung vị 67 ở Tiền vệ và 61 ở hai tuyến còn lại. Các phân bố có phần chồng lấn, cho thấy vì sao cần xét nhiều kỹ năng khi dự đoán.
+
 Các tham số tiền xử lý được học từ phần fit. Ví dụ sau khi fit lại trên train + validation, điểm dứt điểm có min 10 và max 95. Một cầu thủ trong test có điểm 58 được biến đổi thành (58 − 10) / (95 − 10) = 0,5647. Các bảng chất lượng theo cột và thống kê trước/sau có trong bằng chứng thực nghiệm.
 
 == Cấu hình mô hình và môi trường
