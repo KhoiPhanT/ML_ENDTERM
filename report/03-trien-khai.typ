@@ -24,10 +24,11 @@ Một bộ dữ liệu chung gồm X (điểm kỹ năng), y (nhãn tham chiếu
 
 == Các bước triển khai
 
-1. Đọc tệp gốc, xác thực cột, kiểm tra kiểu dữ liệu, ID trùng, điểm thiếu hoặc ngoài miền kỹ năng và mã vị trí. Ghi số lượng trước/sau mỗi bước.
-2. Tách cầu thủ trong phạm vi, ánh xạ mã đầu tiên thành một trong ba nhãn và lưu tuyến phụ. Chọn cột số rồi chia phân tầng theo nhãn tham chiếu.
-3. Fit pipeline điền thiếu nếu cần, Min–Max và KNN trên train. So sánh các cấu hình trên validation. Cây dùng cùng bộ cột và chia tập, giữ thang điểm gốc sau bước xử lý thiếu.
-4. Fit lại các cấu hình được chọn trên train + validation, dự đoán test và xuất bảng/hình. Giữ ID đi cùng từng dự đoán để tìm ca kiểm tra và phân tích tuyến phụ.
+1. *Đọc và khảo sát CSV gốc.* Kiểm tra các cột bắt buộc, số dòng và số cột. Thống kê ID lặp, nhãn thiếu, mã vị trí không nhận diện được, ô thiếu gốc, lỗi chuyển kiểu và điểm ngoài khoảng 1–99. Kết quả kiểm cột được lưu trong `column_quality.csv`.
+2. *Làm sạch và xác định phạm vi.* Chuyển điểm kỹ năng sang kiểu số, kiểm tra ID và nhãn, sau đó loại thủ môn. Ghi số dòng vào, số dòng loại, số dòng còn lại và số ô thay đổi cho mỗi bước trong `data_audit.csv`. Tệp CSV gốc được giữ riêng.
+3. *Tạo nhãn và chia tập.* Gán nhãn theo mã vị trí đầu tiên, giữ các tuyến phụ để phân tích lỗi và chọn 12 cột kỹ năng cho mô hình. Chia phân tầng theo nhãn với seed 42, kiểm tra mỗi ID chỉ xuất hiện trong một tập và lưu kết quả chia trong `splits.csv`.
+4. *Tiền xử lý và chọn cấu hình.* Học các tham số điền thiếu và Min–Max của KNN trên train. Cây dùng cùng bộ cột và giữ thang điểm gốc sau bước xử lý thiếu. Khảo sát phân bố kỹ năng trên train, so sánh cấu hình theo macro-F1 trên validation và lưu điểm của từng lượt thử.
+5. *Đánh giá và đối chiếu.* Khi cấu hình đã chốt, fit lại trên train + validation rồi dự đoán test. Giữ ID trên từng dự đoán để đối chiếu số mẫu, ma trận nhầm lẫn và các trường hợp khớp tuyến phụ. Kết quả từ bước này cung cấp số liệu cho Chương 4.
 
 == Minh họa chạy tay
 
