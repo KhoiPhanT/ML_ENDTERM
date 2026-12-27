@@ -1,0 +1,8 @@
+step,reason,rows_before,removed,rows_after,changed_cells
+read,Read source with 110 columns,19239,0,19239,0
+numeric,Convert skill scores; invalid values become missing,19239,0,19239,0
+missing_id,A stable player ID is required,19239,0,19239,0
+duplicate_id,Keep one row per ID when experimental fields agree,19239,0,19239,0
+missing_position,A reference label is required,19239,0,19239,0
+goalkeeper,Only outfield reference positions are in scope,19239,2132,17107,0
+labels,Store reference label and distinct role groups,17107,0,17107,0

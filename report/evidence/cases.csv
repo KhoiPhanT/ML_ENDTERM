@@ -1,0 +1,7 @@
+sofifa_id,short_name,player_positions,label,groups,multi_group,model,prediction,correct,matches_alternative,case
+113555,E. Rentería,ST,Tiền đạo,"('Tiền đạo',)",False,tree,Tiền đạo,True,False,correct
+139064,L. Ponzio,"CDM, CB",Tiền vệ,"('Tiền vệ', 'Hậu vệ')",True,tree,Hậu vệ,False,True,alternative
+222279,Chang Feiya,"RM, LM, RWB",Tiền vệ,"('Tiền vệ', 'Hậu vệ')",True,tree,Tiền đạo,False,False,outside
+113555,E. Rentería,ST,Tiền đạo,"('Tiền đạo',)",False,knn,Tiền đạo,True,False,correct
+139064,L. Ponzio,"CDM, CB",Tiền vệ,"('Tiền vệ', 'Hậu vệ')",True,knn,Hậu vệ,False,True,alternative
+214099,M. Aaquist,"CM, LW",Tiền vệ,"('Tiền vệ', 'Tiền đạo')",True,knn,Hậu vệ,False,False,outside

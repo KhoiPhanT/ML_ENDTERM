@@ -1,0 +1,19 @@
+split,label,multi_group,n
+test,Hậu vệ,False,786
+test,Hậu vệ,True,174
+test,Tiền vệ,False,784
+test,Tiền vệ,True,271
+test,Tiền đạo,False,423
+test,Tiền đạo,True,129
+train,Hậu vệ,False,3651
+train,Hậu vệ,True,824
+train,Tiền vệ,False,3680
+train,Tiền vệ,True,1243
+train,Tiền đạo,False,1924
+train,Tiền đạo,True,652
+validation,Hậu vệ,False,781
+validation,Hậu vệ,True,178
+validation,Tiền vệ,False,778
+validation,Tiền vệ,True,277
+validation,Tiền đạo,False,397
+validation,Tiền đạo,True,155
