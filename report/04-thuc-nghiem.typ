@@ -53,7 +53,9 @@ Các tham số tiền xử lý được học từ phần fit. Ví dụ sau khi 
 
 == Cấu hình mô hình và môi trường
 
-Môi trường chạy là macOS trên kiến trúc arm64, Python 3.14.4, NumPy 2.5.5, pandas 3.1.2 và scikit-learn 1.10.0. KNN bỏ phiếu đều và dùng Min–Max. Thử k thuộc {3, 5, 9, 15}, kết hợp Euclid và Manhattan. Cây dùng Gini và thử độ sâu {3, 5, 8}. Hai mô hình được chọn theo macro-F1 validation. Khi hòa điểm, ưu tiên cây nông hơn, k nhỏ hơn và Euclid khi k vẫn bằng. Sau khi chốt, các mô hình fit lại trên train + validation và đánh giá trên cùng test.
+Thực nghiệm chạy trên Apple M4 Pro (arm64), bộ nhớ 48 GiB, macOS 26.6.2. Nhóm dùng Python 3.14.4, NumPy 2.5.5 và pandas 3.1.2 để xử lý dữ liệu, scikit-learn 1.10.0 để huấn luyện và đánh giá, Matplotlib 3.11.2 để tạo hình và Typst 0.15.1 để biên dịch báo cáo.
+
+KNN bỏ phiếu đều và dùng Min–Max. Thử k thuộc {3, 5, 9, 15}, kết hợp Euclid và Manhattan. Cây dùng Gini và thử độ sâu {3, 5, 8}. Hai mô hình được chọn theo macro-F1 validation. Khi hòa điểm, ưu tiên cây nông hơn, k nhỏ hơn và Euclid khi k vẫn bằng. Sau khi chốt, các mô hình fit lại trên train + validation và đánh giá trên cùng test.
 
 == Phương pháp đánh giá
 
