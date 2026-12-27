@@ -21,3 +21,7 @@ python -m src.demo 70 76 72 75 78 81 82 80 72 68 68 67
 Lệnh audit xuất nhật ký từng bước, chất lượng theo cột, phép chia theo ID và thống kê tập train. Lệnh đầy đủ lưu bảng validation, test, ma trận nhầm lẫn, kết quả theo tuyến, ví dụ và cấu hình trong `outputs/run`. Demo nhận 12 điểm theo thứ tự được in bởi `python -m src.demo --help` và đọc mô hình được tạo bởi lần chạy cục bộ.
 
 Xem [báo cáo cuối kỳ](report/bao-cao.pdf).
+
+## Biên dịch báo cáo
+
+Dùng Typst và font Times New Roman. Chạy `typst compile report/main.typ report/bao-cao.pdf` từ gốc repo. Các tệp trong `report/evidence/` là bảng và hình của lần thực nghiệm dùng cho PDF.
