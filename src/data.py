@@ -17,7 +17,7 @@ SOURCE_FIELDS = ("sofifa_id", "short_name", "player_positions")
 
 
 def load_data(path: Path, label_positions):
-    raw = pd.read_csv(path, dtype={key: "string" for key in SOURCE_FIELDS})
+    raw = pd.read_csv(path, low_memory=False, dtype={key: "string" for key in SOURCE_FIELDS})
     required = [*SOURCE_FIELDS, *FEATURES]
     missing = sorted(set(required) - set(raw.columns))
     if missing:
