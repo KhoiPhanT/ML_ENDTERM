@@ -9,6 +9,17 @@
     "goalkeeper": 2132
   },
   "dataset_sha256": "b82a9a932ef74729d05e95b6f72334e664711bf6326132d8c38f5912cfc41c3f",
+  "source_sha256": {
+    "__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "comparators.py": "1654c4af715e18cbb54ba59ed3e9364248fc81b2547452daa81b5b75e0511bbc",
+    "data.py": "fe8575541b90a568a36686567b6d1dc70fe9ab049de9f1cd5c3fea6c2e8495b9",
+    "demo.py": "f9c843a0193a7de7bc6befe0b86e6dbd50ef08a873f1eec9ddc10a97a0853819",
+    "evaluate.py": "ea90edc9f91fd39595a3a6b9f6469c31863cf62de37d25fd78c9725d081c2abd",
+    "knn.py": "1ea322e41016f0d25d2098eeb4246ac3699df7035c2740d2c244f5e2b70c483d",
+    "manual_example.py": "338e0ba676f0bf4a418075ef5eba706d67023c3bf6eb189992d6fe33320339fd",
+    "positions.py": "66082bc3406778327eee64276383417f8692d0440bf8a1a08f41c8175fbeb231",
+    "run.py": "6d330d255de173b9afe7c18292cad9fb54192474c403bf3f7c6c6c448085f601"
+  },
   "class_order": [
     "Hậu vệ",
     "Tiền vệ",
