@@ -13,7 +13,7 @@ import sklearn
 
 from .comparators import baseline, decision_tree
 from .data import FEATURES, SEED, fit_profile, load_data, skills, split_data
-from .evaluate import prediction_rows, score, write_evaluation
+from .evaluate import prediction_rows, score, write_evaluation, write_train_eda
 from .knn import knn
 from .positions import CLASSES, label_positions
 
@@ -35,6 +35,7 @@ def examine(input_path, output):
     skills(splits["train"]).groupby(splits["train"]["label"]).describe().to_csv(
         output / "train_skill_summary.csv",
     )
+    write_train_eda(splits["train"], output)
     return splits, source
 
 
@@ -82,6 +83,10 @@ def run(input_path, output):
         dataset_hash = hashlib.file_digest(stream, "sha256").hexdigest()
     run_metadata = {
         **source, "dataset_sha256": dataset_hash,
+        "source_sha256": {
+            item.name: hashlib.sha256(item.read_bytes()).hexdigest()
+            for item in sorted(Path(__file__).parent.glob("*.py"))
+        },
         "class_order": CLASSES, "seed": SEED, "features": FEATURES,
         "splits": {name: len(group) for name, group in splits.items()},
         "versions": {"python": platform.python_version(), "numpy": np.__version__,
