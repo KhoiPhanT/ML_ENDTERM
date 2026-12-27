@@ -8,10 +8,10 @@ Hướng phát triển là thử dự đoán đa nhãn và đánh giá trên phi
 
 = Tài liệu tham khảo
 
-+ [1] Stefano Leone. #link("https://www.kaggle.com/datasets/stefanoleone992/fifa-22-complete-player-dataset")[FIFA 22 Complete Player Dataset], Kaggle, phiên bản 3. Tệp `players_22.csv`, dữ liệu thu thập từ SoFIFA.
-+ [2] Nhóm học phần Machine Learning. Bài tập d9/d11 về KNN và d12 về cây quyết định; mẫu báo cáo cuối kỳ do học phần cung cấp.
-+ [3] Scikit-learn. #link("https://scikit-learn.org/stable/modules/neighbors.html")[Nearest Neighbors] và #link("https://scikit-learn.org/stable/modules/tree.html")[Decision Trees].
-+ [4] Scikit-learn. #link("https://scikit-learn.org/stable/modules/model_evaluation.html")[Metrics and scoring].
++ Stefano Leone. #link("https://www.kaggle.com/datasets/stefanoleone992/fifa-22-complete-player-dataset")[FIFA 22 Complete Player Dataset], Kaggle, phiên bản 3. Tệp `players_22.csv`, dữ liệu thu thập từ SoFIFA.
++ Nhóm học phần Machine Learning. Bài tập d9/d11 về KNN và d12 về cây quyết định; mẫu báo cáo cuối kỳ do học phần cung cấp.
++ Scikit-learn. #link("https://scikit-learn.org/stable/modules/neighbors.html")[Nearest Neighbors] và #link("https://scikit-learn.org/stable/modules/tree.html")[Decision Trees].
++ Scikit-learn. #link("https://scikit-learn.org/stable/modules/model_evaluation.html")[Metrics and scoring].
 
 = Phụ lục
 
@@ -28,4 +28,4 @@ python -m src.run --data dataset/raw/players_22.csv --output outputs/run
 python -m src.manual_example
 ```
 
-SHA-256 của CSV gốc, các lớp, bộ cột, seed và cấu hình chốt được lưu trong `report/evidence/run_metadata.json`. Bằng chứng bổ sung gồm nhật ký làm sạch, bảng chất lượng từng cột, bảng dữ liệu theo tập/lớp, bảng thử validation, ma trận nhầm lẫn và bảng lỗi theo tuyến. Lần chạy cục bộ tạo danh sách chia và dự đoán theo ID để có thể kiểm lại các bảng tổng hợp.
+SHA-256 của CSV gốc và mã nguồn, các lớp, bộ cột, seed và cấu hình chốt được lưu trong `report/evidence/run_metadata.json`. Bằng chứng bổ sung gồm nhật ký làm sạch, bảng chất lượng từng cột, bảng dữ liệu theo tập/lớp, bảng thử validation, ma trận nhầm lẫn và bảng lỗi theo tuyến. Lần chạy cục bộ tạo danh sách chia và dự đoán theo ID để có thể kiểm lại các bảng tổng hợp.
